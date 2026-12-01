@@ -261,3 +261,8 @@ tbody tr.selected-row
     outline: 1px solid #438cff;
 }
 
+.table-note {
+    margin-top: 10px;
+    color: #91a8c5;
+    font-size: 12px;
+}
